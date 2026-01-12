@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Email validator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+</head>
+
+<body>
+    <!-- header part and nav bar -->
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="imgs/email.svg" alt="email">
+                <span>iValidate</span>
+            </div>
+            <ul>
+                <li><a href="/">home</a></li>
+                <li><a href="/">about</a></li>
+                <li><a href="/">contact us</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!-- main part -->
+    <main>
+        <h1>Enter your eamil to Validate</h1>
+        <div class="container">
+            <form action="/submit" method="post">
+                <!-- Text input for username -->
+                <label for="username">Email:</label>
+                <input placeholder="Enter your email to validate" type="text" id="username" name="username" required>
+
+                <br><br>
+
+                <!-- Password input -->
+                <!-- <label for="password">Password:</label>
+                <input type="password" id="password" name="password" required>
+                <br><br> -->
+
+                <!-- Radio buttons for gender -->
+                <!-- <label>Gender:</label>
+                <input type="radio" id="male" name="gender" value="male">
+                <label for="male">Male</label>
+                <input type="radio" id="female" name="gender" value="female">
+                <label for="female">Female</label>
+                <br><br> -->
+
+                <!-- Submit button -->
+                <input id="submitBtn" class="btn" type="submit" value="Submit">
+            </form>
+        </div>
+        <!-- eamil creation -->
+
+        <div  class="container">
+            <h2>your results</h2>
+            <div id="resultcont">
+                your results will show here 
+                <img src="imgs/loading.svg" alt="loading">
+            </div>
+        </div>
+    </main>
+    <!-- footer part -->
+    <footer>
+        Copyright iValidate.com | All Rights Reserved
+    </footer>
+
+
+
+
+
+
+
+
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
